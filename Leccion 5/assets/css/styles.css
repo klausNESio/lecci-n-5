@@ -1,0 +1,38 @@
+body {
+  background-color: #dfdcdc;
+}
+
+h1,
+h2 {
+  color: #301818;
+}
+
+img {
+  display: block;
+  margin: auto;
+}
+
+.contenedor {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 20px;
+}
+
+main {
+    text-align: justify;
+    padding: 20px;
+    max-width: 900px;
+}
+
+aside {
+    margin: 80px auto;
+    max-width: 300px;
+    background-color: #cfcfcf;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+iframe {
+    padding: 30px;
+}
